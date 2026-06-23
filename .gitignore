@@ -1,0 +1,21 @@
+# Source module folders (3GB) - Not for GitHub
+3B1/
+3B2/
+3B3/
+3B4/
+3B5/
+3B6/
+3F1/
+3F2/
+3F3/
+3F4/
+3F7/
+3F8/
+3M1/
+4M21/
+temp_xlsx/
+Latex/
+
+# Keep final results
+!print/
+!choices
